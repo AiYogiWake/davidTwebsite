@@ -1,0 +1,165 @@
+{
+  "categories": [
+    {
+      "id": "business-systems",
+      "label": "Business Systems",
+      "articles": [
+        {
+          "id": "bs1",
+          "title": "How to Build Systems That Scale Without You",
+          "blurb": "Most founders build businesses that depend entirely on their presence. This piece breaks down the architecture of true operational leverage — so your business performs at its peak whether you are in the room or not."
+        },
+        {
+          "id": "bs2",
+          "title": "The 5 Bottlenecks Killing Your Growth (And How to Identify Them Fast)",
+          "blurb": "Growth plateaus rarely happen by accident. There is usually a root cause — a system gap, a positioning problem, or a leverage deficit. This framework gives you the diagnostic tools to find and fix the real constraint."
+        },
+        {
+          "id": "bs3",
+          "title": "Standard Operating Procedures That Actually Get Used",
+          "blurb": "SOPs fail when they are built by people who do not understand the work. Here is how to design operating procedures that teams adopt — and that compound into real organizational performance."
+        },
+        {
+          "id": "bs4",
+          "title": "Positioning as Infrastructure: Why Most Businesses Get It Wrong",
+          "blurb": "Your positioning is not a marketing decision — it is a business systems decision. This article explores how strategic positioning impacts everything from pricing and talent to deal flow and partnerships."
+        },
+        {
+          "id": "bs5",
+          "title": "The Architecture of a High-Performance Advisory Relationship",
+          "blurb": "What separates a transactional consultant from a strategic advisor? This piece outlines the principles behind advisory relationships that drive measurable, lasting transformation."
+        }
+      ]
+    },
+    {
+      "id": "conscious-leadership",
+      "label": "Conscious Leadership",
+      "articles": [
+        {
+          "id": "cl1",
+          "title": "What Sovereignty Actually Means for a Modern Leader",
+          "blurb": "Real leadership starts with ownership — of your decisions, your standards, and your energy. This piece unpacks what sovereignty looks like in practice, beyond the philosophy."
+        },
+        {
+          "id": "cl2",
+          "title": "Discipline as a Form of Self-Respect",
+          "blurb": "Discipline is not about punishment or restriction. It is the clearest signal you can send to yourself and others about what you value. This piece explores the relationship between disciplined action and lasting authority."
+        },
+        {
+          "id": "cl3",
+          "title": "The Room You Show Up In Determines the Leader You Become",
+          "blurb": "Environment shapes identity faster than intention does. A reflection on why the quality of your network — not just its size — is the most powerful accelerant for leadership development."
+        },
+        {
+          "id": "cl4",
+          "title": "Leading Without a Title: Authority That Comes From Within",
+          "blurb": "Some of the most influential operators in any room have no formal title attached to their name. Here is what earns real authority — and how to develop it deliberately."
+        }
+      ]
+    },
+    {
+      "id": "biohacking-performance",
+      "label": "Biohacking & Performance",
+      "articles": [
+        {
+          "id": "bp1",
+          "title": "Music as a Biohack: How Sound Reshapes State",
+          "blurb": "Frequency, rhythm, and intention are not metaphors — they are mechanisms. This piece explores the science and practice behind using music as a performance technology for mental clarity and emotional regulation."
+        },
+        {
+          "id": "bp2",
+          "title": "The Performance Stack for Founders: Sleep, Movement, Recovery, and Output",
+          "blurb": "What separates founders who sustain peak performance from those who burn out? The answer is not willpower — it is protocol. This article outlines a practical performance stack for operators and leaders."
+        },
+        {
+          "id": "bp3",
+          "title": "Consciousness and Cognition: The Frontier Operators Are Paying Attention To",
+          "blurb": "The leading edge of performance is moving beyond nutrition and sleep into consciousness optimization. Here is what the most serious performers are exploring — and why it matters for leaders."
+        },
+        {
+          "id": "bp4",
+          "title": "Nature, Regeneration, and the Case for Intentional Disconnection",
+          "blurb": "High performance requires recovery. This piece draws on lessons from regenerative communities and immersive nature experiences — and what they teach us about sustainable excellence."
+        }
+      ]
+    },
+    {
+      "id": "ai-technology",
+      "label": "AI & Future Technology",
+      "articles": [
+        {
+          "id": "ai1",
+          "title": "The AI Leverage Stack: What Every Founder Should Have Running by Q2",
+          "blurb": "AI is not a future problem — it is a present opportunity gap. This article outlines the foundational AI systems that give founders a measurable operational advantage, starting today."
+        },
+        {
+          "id": "ai2",
+          "title": "Automation Without Chaos: Building AI Into Your Business Without Breaking It",
+          "blurb": "Implementing AI poorly can create more friction than it removes. Here is the framework for sequencing AI adoption in a way that is stable, scalable, and actually used by your team."
+        },
+        {
+          "id": "ai3",
+          "title": "Why Most Businesses Are Underusing Their Data (And What to Do About It)",
+          "blurb": "Data is not automatically an asset — only structured, accessible data creates leverage. This piece breaks down the principles of building an intelligence infrastructure that compounds over time."
+        },
+        {
+          "id": "ai4",
+          "title": "The Human + AI Partnership: How Leaders Stay Irreplaceable",
+          "blurb": "AI will not replace thoughtful leaders — but it will replace those who fail to integrate it well. Here is how to position yourself as the intelligent hub of an AI-augmented operation."
+        }
+      ]
+    },
+    {
+      "id": "media-strategy",
+      "label": "Media Strategy",
+      "articles": [
+        {
+          "id": "ms1",
+          "title": "Why Most Founders Do Not Have a Media Strategy — And Why That Costs Them",
+          "blurb": "Being good at what you do is not enough. This piece makes the case for why every serious operator needs a media strategy — and what happens when you finally build one."
+        },
+        {
+          "id": "ms2",
+          "title": "Narrative Capital: The Currency That Compounds",
+          "blurb": "The story people tell about your business is the most valuable asset you are probably not managing. This article explores how to build, protect, and deploy narrative capital strategically."
+        },
+        {
+          "id": "ms3",
+          "title": "Event Press Coverage as a Business Development Tool",
+          "blurb": "Events are not just experiences — they are media opportunities. This piece outlines how to turn live events into long-form content, credibility signals, and inbound deal flow."
+        },
+        {
+          "id": "ms4",
+          "title": "The Anatomy of a High-Converting Media Partnership",
+          "blurb": "Not all media partnerships are created equal. Here is how to structure collaborations that generate real business outcomes — not just impressions and reach metrics."
+        }
+      ]
+    },
+    {
+      "id": "community-building",
+      "label": "Community Building",
+      "articles": [
+        {
+          "id": "cb1",
+          "title": "The Difference Between an Audience and a Community (And Why It Matters)",
+          "blurb": "Audiences consume. Communities build. This piece explores the structural and philosophical differences — and why building a real community is one of the highest-leverage things an operator can do."
+        },
+        {
+          "id": "cb2",
+          "title": "Curation as the Core Function: Why Who Is in the Room Changes Everything",
+          "blurb": "The quality of any community is determined by the standards applied at the door. This article explores the principles behind intentional curation — and why most communities fail because they do not take this seriously."
+        },
+        {
+          "id": "cb3",
+          "title": "Building Network Flywheel Effects That Compound Over Time",
+          "blurb": "The most valuable networks get more valuable the longer you are inside them. Here is how to design community architecture that creates compounding returns for every member."
+        },
+        {
+          "id": "cb4",
+          "title": "From Events to Ecosystems: How to Build Community That Lives Between Gatherings",
+          "blurb": "Events are moments. Ecosystems are ongoing. This piece examines how to design the connective tissue between live events that keeps community alive and productive year-round."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "members": [
+    {
+      "id": "david-townshend",
+      "name": "David Townshend",
+      "role": "Founder, The Spider Network / Artist & Journalist",
+      "bio": "David Townshend is the Founder of The Spider Network and a Journalist & Strategic Partner with Biohack Yourself Media. As the artist JEWSUS, he bridges conscious music with real-world community building, advisory work, and cultural strategy. His work spans performance, journalism, event strategy, AI systems consulting, and cultivating a global network of operators, founders, and leaders.",
+      "tags": ["Founder", "Artist", "Journalist", "Strategist"]
+    },
+    {
+      "id": "romo-sykes",
+      "name": "Romo Sykes",
+      "role": "Strategic Advisor",
+      "bio": "A seasoned operator with experience across multiple industries, Romo Sykes contributes strategic guidance and partnership development to The Spider Network ecosystem. His background in business development and network strategy supports the community's growth and deal-flow capabilities.",
+      "tags": ["Strategy", "Partnerships", "Advisory"]
+    },
+    {
+      "id": "jonathan-barry",
+      "name": "Jonathan Barry",
+      "role": "Network Partner",
+      "bio": "Jonathan Barry brings a sharp lens to business systems, capital strategy, and cross-industry relationship building. As a key partner within The Spider Network, he connects high-caliber operators and facilitates deal flow across sectors including real estate, investment, and professional services.",
+      "tags": ["Capital", "Real Estate", "Deal Flow"]
+    },
+    {
+      "id": "scarlett-arana",
+      "name": "Scarlett Arana",
+      "role": "Events & Community Partner",
+      "bio": "With years of experience in events production and community strategy, Scarlett Arana leads the design of high-touch network experiences. She ensures that Spider Network events deliver meaningful connections and lasting business outcomes for every attendee.",
+      "tags": ["Events", "Community", "Strategy"]
+    },
+    {
+      "id": "anthony-tereza-lolli",
+      "name": "Anthony & Tereza Lolli",
+      "role": "Biohack Yourself Media — Featured Visionaries",
+      "bio": "Anthony and Tereza Lolli are accomplished entrepreneurs whose work spans real estate, media, and personal development. Featured prominently in Biohack Yourself Media, they exemplify the standard of purpose-driven leadership and high-performance living that defines the network David operates within.",
+      "tags": ["Entrepreneurship", "Media", "Leadership"]
+    },
+    {
+      "id": "gary-fowler",
+      "name": "Gary Fowler",
+      "role": "AI & Technology Strategist",
+      "bio": "Gary Fowler is an internationally recognized AI strategist and technology entrepreneur with a portfolio spanning AI ventures, media, and enterprise consulting. His expertise in artificial intelligence, business systems, and global market access enhances The Spider Network's technology and innovation arm.",
+      "tags": ["AI", "Technology", "Innovation"]
+    },
+    {
+      "id": "glensky-inagas",
+      "name": "Glensky Inagas",
+      "role": "Founding Team",
+      "bio": "As a founding team member of The Spider Network, Glensky Inagas has been instrumental in shaping the community's core infrastructure, values, and member experience. His commitment to excellence and operator-level standards is woven into the fabric of everything the network represents.",
+      "tags": ["Founding Team", "Infrastructure", "Culture"]
+    },
+    {
+      "id": "michael-matthew",
+      "name": "Michael Matthew",
+      "role": "Network Partner",
+      "bio": "Michael Matthew operates at the intersection of business development, capital markets, and strategic partnerships. His work within The Spider Network focuses on curating high-value connections and facilitating opportunities that drive measurable outcomes for members.",
+      "tags": ["Business Development", "Capital Markets", "Partnerships"]
+    }
+  ]
+}

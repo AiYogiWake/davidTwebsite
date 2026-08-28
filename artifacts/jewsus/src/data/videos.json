@@ -1,0 +1,228 @@
+{
+  "officialMusicVideos": [
+    {
+      "id": "who-we-are-mv",
+      "title": "Who We Are",
+      "youtubeUrl": "https://youtu.be/GVW7b2HkDpA?si=qxVFNEAlbAEJgjV9",
+      "youtubeId": "GVW7b2HkDpA",
+      "type": "Official Music Video"
+    },
+    {
+      "id": "soul-food-mv",
+      "title": "Soul Food",
+      "youtubeUrl": "https://youtu.be/i9oM8G-EDcw?si=Jo-DaTqGU5prGiau",
+      "youtubeId": "i9oM8G-EDcw",
+      "type": "Official Music Video"
+    },
+    {
+      "id": "god-consciousness-mv",
+      "title": "God Consciousness",
+      "youtubeUrl": "https://youtu.be/n1wPXRtSr28?si=6eeJMjWBpTLGsVSF",
+      "youtubeId": "n1wPXRtSr28",
+      "type": "Official Music Video"
+    },
+    {
+      "id": "ones-weve-been-waiting-for-mv",
+      "title": "Ones We've Been Waiting For",
+      "youtubeUrl": "https://youtu.be/VFiD6eoUZx0?si=2AWnPePomgKgQRv7",
+      "youtubeId": "VFiD6eoUZx0",
+      "type": "Official Music Video"
+    },
+    {
+      "id": "lavender-dream-mv",
+      "title": "Lavender Dream",
+      "youtubeUrl": "https://youtu.be/WgZKOtfLYrM?si=t2YE2q_IgJ2_yWQQ",
+      "youtubeId": "WgZKOtfLYrM",
+      "type": "Official Music Video"
+    },
+    {
+      "id": "nectar-drop-mv",
+      "title": "Nectar Drop",
+      "youtubeUrl": "https://youtu.be/qwB7yBkvXiM?si=OuNmyHLNhRP-WCA9",
+      "youtubeId": "qwB7yBkvXiM",
+      "type": "Official Music Video",
+      "featured": true
+    }
+  ],
+  "livePerformances": [
+    {
+      "id": "never-back-down-envision",
+      "title": "Never Back Down — Envision Festival",
+      "youtubeUrl": "https://youtu.be/anKNvQujJxY?si=SM67quf2XtW6ZjDL",
+      "youtubeId": "anKNvQujJxY",
+      "type": "Live Performance"
+    },
+    {
+      "id": "open-mic-miami",
+      "title": "Open Mic Performance — Miami",
+      "youtubeUrl": "https://youtu.be/P-8lYUOJyOE?si=Wk1zxUszCTLf0xO-",
+      "youtubeId": "P-8lYUOJyOE",
+      "type": "Live Performance"
+    },
+    {
+      "id": "fire-ceremony",
+      "title": "Fire Ceremony — Medicine Music Song Circles",
+      "youtubeUrl": "https://youtu.be/h9QV2IPvLeA?si=v4r_iTpdvyGH-fjm",
+      "youtubeId": "h9QV2IPvLeA",
+      "type": "Live Performance"
+    },
+    {
+      "id": "spayde-theater",
+      "title": "Live Performance — Spayde Theater",
+      "youtubeUrl": "https://youtu.be/Zfqs_4jQaeM?si=dpZOmDxBbpZCRYL4",
+      "youtubeId": "Zfqs_4jQaeM",
+      "type": "Live Performance"
+    },
+    {
+      "id": "diwali-festival",
+      "title": "Diwali Festival — Live Performance",
+      "youtubeUrl": "https://youtu.be/MElY2aLBpOQ?si=KOHtqNyIfTVK8UNQ",
+      "youtubeId": "MElY2aLBpOQ",
+      "type": "Live Performance"
+    },
+    {
+      "id": "lavender-dream-live",
+      "title": "Lavender Dream — Live Performance",
+      "youtubeUrl": "https://youtu.be/qI4p49j68sk?si=FjTL7QYz-EVdUyLg",
+      "youtubeId": "qI4p49j68sk",
+      "type": "Live Performance"
+    },
+    {
+      "id": "cafe-paradiso-set",
+      "title": "1 Hour Live Set — Cafe Paradiso",
+      "youtubeUrl": "https://youtu.be/9vghB3My3B4?si=OmZMmuAUkw48DYxc",
+      "youtubeId": "9vghB3My3B4",
+      "type": "Live Performance"
+    },
+    {
+      "id": "tonight-live-1",
+      "title": "Tonight — Live Performance",
+      "youtubeUrl": "https://youtu.be/cUf34J9IYzQ?si=8Zhv9PxvZGUEjk8y",
+      "youtubeId": "cUf34J9IYzQ",
+      "type": "Live Performance"
+    },
+    {
+      "id": "tonight-live-2",
+      "title": "Tonight — Live Performance (Alt)",
+      "youtubeUrl": "https://youtu.be/DTETYGZEVNU?si=cqI6T9Tbgxed0F--",
+      "youtubeId": "DTETYGZEVNU",
+      "type": "Live Performance"
+    }
+  ],
+  "freestyles": [
+    {
+      "id": "first-freestyle-age-12",
+      "title": "First Freestyle Rap Video — Age 12",
+      "youtubeUrl": "https://youtu.be/1Db7cn5xAcg?si=f0TlMYPOKE86c_C7",
+      "youtubeId": "1Db7cn5xAcg",
+      "type": "Freestyle"
+    }
+  ],
+  "instagramReels": [
+    {
+      "id": "harry-mack-freestyle",
+      "title": "Harry Mack Freestyle Highlight (FEATURED)",
+      "url": "https://www.instagram.com/reel/DTRjgh_kfod/?igsh=MWJoMG4zdHNuNGp3ZA==",
+      "featured": true
+    },
+    {
+      "id": "clearly-sage-young",
+      "title": "Clearly ft Sage Young",
+      "url": "https://www.instagram.com/reel/DTYSN4Kj5XS/?igsh=MWs1c2Zic3ZpNmlzZQ=="
+    },
+    {
+      "id": "lj-fino-interview",
+      "title": "Interview with Producer LJ FINO",
+      "url": "https://www.instagram.com/reel/DR41Nf5COJf/?igsh=emdpNDE4bXNjZTNy",
+      "featured": true
+    },
+    {
+      "id": "art-basel-photos",
+      "title": "Photos with Artists — Art Basel",
+      "url": "https://www.instagram.com/p/DR2djt2EUoF/?igsh=MWxwdTluaGRmbmZmdQ=="
+    },
+    {
+      "id": "maps-freestyle-venue",
+      "title": "MAPS Freestyle Venue",
+      "url": "https://www.instagram.com/reel/DMCfc_iAipx/?igsh=MWhscHdkdnAxOHBocQ=="
+    },
+    {
+      "id": "channeling-frequencies-mv-reel",
+      "title": "Channeling Frequencies MV Reel",
+      "url": "https://www.instagram.com/reel/DMBmryoSi5p/?igsh=MWpuYXd3eTNlcXlkMg=="
+    },
+    {
+      "id": "channeling-frequencies-pt2",
+      "title": "Channeling Frequencies Part 2",
+      "url": "https://www.instagram.com/reel/DL_A2r_Su9t/?igsh=djVma2I1ZTFnM25i"
+    },
+    {
+      "id": "maps-cypher-thousands",
+      "title": "MAPS Freestyle Cypher — In Front of Thousands",
+      "url": "https://www.instagram.com/reel/DLkQLlwAgyu/?igsh=MW90eTF6cWxneW16Zw==",
+      "featured": true
+    },
+    {
+      "id": "maejor-interview",
+      "title": "Interview with MAEJOR",
+      "url": "https://www.instagram.com/reel/DLc9KYaAxyj/?igsh=MWVzMWp1dnN6c203Ng==",
+      "featured": true
+    },
+    {
+      "id": "fungi-flows-freestyle",
+      "title": "FUNGI FLOWS Freestyle Cypher",
+      "url": "https://www.instagram.com/reel/DLNuZJeyxP2/?igsh=MW5sOGs5NHM3ZGd2NA=="
+    },
+    {
+      "id": "ones-weve-been-waiting-for-reel",
+      "title": "The Ones We've Been Waiting For MV Reel",
+      "url": "https://www.instagram.com/reel/DKGgfkmg8aG/?igsh=MWMwYmltZmtweGluYg=="
+    },
+    {
+      "id": "take-a-moment-mv-reel",
+      "title": "Take A Moment Official MV Reel",
+      "url": "https://www.instagram.com/reel/C4tgplCOYEU/?igsh=M3F6dzd6NHZwOXZh"
+    },
+    {
+      "id": "nectar-drop-1m-views",
+      "title": "1,000,000 Views on Nectar Drop Celebration",
+      "url": "https://www.instagram.com/reel/C4Dx8StuQKK/?igsh=ZzFyZmJsdGZxNTM0",
+      "featured": true
+    },
+    {
+      "id": "cosmic-tribe-mv",
+      "title": "Cosmic Tribe MV",
+      "url": "https://www.instagram.com/reel/C3xeaUYuujQ/?igsh=aWc5bG02eGM2ZHpt"
+    },
+    {
+      "id": "dont-stop-mv",
+      "title": "Don't Stop Official MV",
+      "url": "https://www.instagram.com/reel/C3fw6Hju6tu/?igsh=ODdydGtrdHB2MDVs"
+    },
+    {
+      "id": "john-mana-freestyle",
+      "title": "John Mana Freestyle Challenge",
+      "url": "https://www.instagram.com/reel/C3SzLMGOuH3/?igsh=ZWdvbnhmenZpZWNs"
+    },
+    {
+      "id": "i-am-mv",
+      "title": "I AM MV",
+      "url": "https://www.instagram.com/reel/C3C6ZcIOT0o/?igsh=dno4MmpxY2s2cWh3"
+    },
+    {
+      "id": "roses-mv",
+      "title": "ROSES MV",
+      "url": "https://www.instagram.com/reel/C2vtlaGOIt4/?igsh=MXR5M2NnZTduZ25zOA=="
+    },
+    {
+      "id": "abundance-mv",
+      "title": "ABUNDANCE MV",
+      "url": "https://www.instagram.com/reel/C2NRnHaOZUj/?igsh=NnJ0cTVpbW11ZTRr"
+    },
+    {
+      "id": "harmonize-mv",
+      "title": "HARMONIZE MV",
+      "url": "https://www.instagram.com/reel/Cy0FXoWOsek/?igsh=MXY3OXY5cDEwc2tkYQ=="
+    }
+  ]
+}

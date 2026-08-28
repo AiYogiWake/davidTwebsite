@@ -1,0 +1,269 @@
+{
+  "featured": [
+    {
+      "id": "part-of-the-source",
+      "title": "Part of the Source",
+      "type": "Album",
+      "year": 2024,
+      "spotifyUrl": "https://open.spotify.com/artist/4jg6IGGUnrIEqL9PCXpwVq?si=qsPBVOs2Q06klVFgq3uj1A",
+      "appleMusicUrl": "https://music.apple.com/us/album/part-of-the-source/1832042140",
+      "soundcloudUrl": "https://on.soundcloud.com/Pwjy7U1XhVIQIT5An7",
+      "featured": true
+    },
+    {
+      "id": "nectar-drop",
+      "title": "Nectar Drop",
+      "type": "Single",
+      "year": 2023,
+      "plays": "268,103",
+      "spotifyUrl": "https://open.spotify.com/artist/4jg6IGGUnrIEqL9PCXpwVq?si=qsPBVOs2Q06klVFgq3uj1A",
+      "appleMusicUrl": "https://music.apple.com/us/album/part-of-the-source/1832042140",
+      "featured": true
+    },
+    {
+      "id": "channel-frequencies",
+      "title": "Channel Frequencies",
+      "type": "Single",
+      "year": 2025,
+      "spotifyUrl": "https://open.spotify.com/artist/4jg6IGGUnrIEqL9PCXpwVq?si=qsPBVOs2Q06klVFgq3uj1A",
+      "featured": true
+    },
+    {
+      "id": "abundance-flowing",
+      "title": "Abundance Flowing",
+      "type": "Single",
+      "year": 2025,
+      "spotifyUrl": "https://open.spotify.com/artist/4jg6IGGUnrIEqL9PCXpwVq?si=qsPBVOs2Q06klVFgq3uj1A",
+      "featured": true
+    }
+  ],
+  "tracklist": [
+    "Part of the Source",
+    "Don't Stop",
+    "The One(s) We've Been Waiting For",
+    "Soul Food",
+    "Loving Me",
+    "Who We Are",
+    "Lavender Dream",
+    "Abundance",
+    "Cosmic Tribe",
+    "Nature's Epiphany",
+    "Take A Moment",
+    "Living In The Now",
+    "Sat Nam",
+    "Pure Love",
+    "Shalom Chaverim"
+  ],
+  "catalog": [
+    {
+      "id": "nectar-drop",
+      "title": "Nectar Drop",
+      "type": "Single",
+      "year": 2023,
+      "plays": "268,103",
+      "spotifyUrl": "https://open.spotify.com/artist/4jg6IGGUnrIEqL9PCXpwVq?si=qsPBVOs2Q06klVFgq3uj1A",
+      "appleMusicUrl": "https://music.apple.com/us/album/part-of-the-source/1832042140"
+    },
+    {
+      "id": "channel-frequencies",
+      "title": "Channel Frequencies",
+      "type": "Single",
+      "year": 2025,
+      "spotifyUrl": "https://open.spotify.com/artist/4jg6IGGUnrIEqL9PCXpwVq?si=qsPBVOs2Q06klVFgq3uj1A"
+    },
+    {
+      "id": "abundance-flowing",
+      "title": "Abundance Flowing",
+      "type": "Single",
+      "year": 2025,
+      "spotifyUrl": "https://open.spotify.com/artist/4jg6IGGUnrIEqL9PCXpwVq?si=qsPBVOs2Q06klVFgq3uj1A"
+    },
+    {
+      "id": "the-arrival",
+      "title": "The Arrival",
+      "type": "Featured",
+      "year": 2023,
+      "spotifyUrl": "https://open.spotify.com/artist/4jg6IGGUnrIEqL9PCXpwVq?si=qsPBVOs2Q06klVFgq3uj1A"
+    },
+    {
+      "id": "harmonize",
+      "title": "Harmonize",
+      "type": "Single",
+      "year": 2023,
+      "spotifyUrl": "https://open.spotify.com/artist/4jg6IGGUnrIEqL9PCXpwVq?si=qsPBVOs2Q06klVFgq3uj1A"
+    },
+    {
+      "id": "dont-stop",
+      "title": "Don't Stop",
+      "type": "Single",
+      "spotifyUrl": "https://open.spotify.com/artist/4jg6IGGUnrIEqL9PCXpwVq?si=qsPBVOs2Q06klVFgq3uj1A"
+    },
+    {
+      "id": "ones-weve-been-waiting-for",
+      "title": "The One(s) We've Been Waiting For",
+      "type": "Single",
+      "spotifyUrl": "https://open.spotify.com/artist/4jg6IGGUnrIEqL9PCXpwVq?si=qsPBVOs2Q06klVFgq3uj1A"
+    },
+    {
+      "id": "soul-food",
+      "title": "Soul Food",
+      "type": "Single",
+      "spotifyUrl": "https://open.spotify.com/artist/4jg6IGGUnrIEqL9PCXpwVq?si=qsPBVOs2Q06klVFgq3uj1A"
+    },
+    {
+      "id": "loving-me",
+      "title": "Loving Me",
+      "type": "Single",
+      "spotifyUrl": "https://open.spotify.com/artist/4jg6IGGUnrIEqL9PCXpwVq?si=qsPBVOs2Q06klVFgq3uj1A"
+    },
+    {
+      "id": "who-we-are",
+      "title": "Who We Are",
+      "type": "Single",
+      "spotifyUrl": "https://open.spotify.com/artist/4jg6IGGUnrIEqL9PCXpwVq?si=qsPBVOs2Q06klVFgq3uj1A"
+    },
+    {
+      "id": "lavender-dream",
+      "title": "Lavender Dream",
+      "type": "Single",
+      "spotifyUrl": "https://open.spotify.com/artist/4jg6IGGUnrIEqL9PCXpwVq?si=qsPBVOs2Q06klVFgq3uj1A"
+    },
+    {
+      "id": "abundance",
+      "title": "Abundance",
+      "type": "Single",
+      "spotifyUrl": "https://open.spotify.com/artist/4jg6IGGUnrIEqL9PCXpwVq?si=qsPBVOs2Q06klVFgq3uj1A"
+    },
+    {
+      "id": "cosmic-tribe",
+      "title": "Cosmic Tribe",
+      "type": "Single",
+      "spotifyUrl": "https://open.spotify.com/artist/4jg6IGGUnrIEqL9PCXpwVq?si=qsPBVOs2Q06klVFgq3uj1A"
+    },
+    {
+      "id": "natures-epiphany",
+      "title": "Nature's Epiphany",
+      "type": "Single",
+      "spotifyUrl": "https://open.spotify.com/artist/4jg6IGGUnrIEqL9PCXpwVq?si=qsPBVOs2Q06klVFgq3uj1A"
+    },
+    {
+      "id": "freedom",
+      "title": "Freedom (Feat. Myster-E & Dvir)",
+      "type": "Single",
+      "spotifyUrl": "https://open.spotify.com/artist/4jg6IGGUnrIEqL9PCXpwVq?si=qsPBVOs2Q06klVFgq3uj1A"
+    },
+    {
+      "id": "never-back-down",
+      "title": "Never Back Down (Feat. John Mana)",
+      "type": "Single",
+      "spotifyUrl": "https://open.spotify.com/artist/4jg6IGGUnrIEqL9PCXpwVq?si=qsPBVOs2Q06klVFgq3uj1A"
+    },
+    {
+      "id": "run-away",
+      "title": "Run Away (Feat. Big J)",
+      "type": "Single",
+      "spotifyUrl": "https://open.spotify.com/artist/4jg6IGGUnrIEqL9PCXpwVq?si=qsPBVOs2Q06klVFgq3uj1A"
+    },
+    {
+      "id": "guiding-my-steps",
+      "title": "Guiding My Steps (Feat. Big J)",
+      "type": "Single",
+      "spotifyUrl": "https://open.spotify.com/artist/4jg6IGGUnrIEqL9PCXpwVq?si=qsPBVOs2Q06klVFgq3uj1A"
+    },
+    {
+      "id": "unite",
+      "title": "Unite (Feat. Big J & Brother Gaia)",
+      "type": "Single",
+      "spotifyUrl": "https://open.spotify.com/artist/4jg6IGGUnrIEqL9PCXpwVq?si=qsPBVOs2Q06klVFgq3uj1A"
+    },
+    {
+      "id": "tonight",
+      "title": "Tonight Ft Abushady (Prod. Fr33sol)",
+      "type": "Single",
+      "spotifyUrl": "https://open.spotify.com/artist/4jg6IGGUnrIEqL9PCXpwVq?si=qsPBVOs2Q06klVFgq3uj1A"
+    },
+    {
+      "id": "sat-nam",
+      "title": "Sat Nam",
+      "type": "Single",
+      "spotifyUrl": "https://open.spotify.com/artist/4jg6IGGUnrIEqL9PCXpwVq?si=qsPBVOs2Q06klVFgq3uj1A"
+    },
+    {
+      "id": "pure-love",
+      "title": "Pure Love",
+      "type": "Single",
+      "spotifyUrl": "https://open.spotify.com/artist/4jg6IGGUnrIEqL9PCXpwVq?si=qsPBVOs2Q06klVFgq3uj1A"
+    },
+    {
+      "id": "pink-panther",
+      "title": "Pink Panther",
+      "type": "Single",
+      "spotifyUrl": "https://open.spotify.com/artist/4jg6IGGUnrIEqL9PCXpwVq?si=qsPBVOs2Q06klVFgq3uj1A"
+    },
+    {
+      "id": "take-a-moment",
+      "title": "Take A Moment",
+      "type": "Single",
+      "spotifyUrl": "https://open.spotify.com/artist/4jg6IGGUnrIEqL9PCXpwVq?si=qsPBVOs2Q06klVFgq3uj1A"
+    },
+    {
+      "id": "living-in-the-now",
+      "title": "Living In The Now",
+      "type": "Single",
+      "spotifyUrl": "https://open.spotify.com/artist/4jg6IGGUnrIEqL9PCXpwVq?si=qsPBVOs2Q06klVFgq3uj1A"
+    },
+    {
+      "id": "so-much-pain",
+      "title": "So Much Pain",
+      "type": "Single",
+      "spotifyUrl": "https://open.spotify.com/artist/4jg6IGGUnrIEqL9PCXpwVq?si=qsPBVOs2Q06klVFgq3uj1A"
+    },
+    {
+      "id": "wake-up",
+      "title": "Wake Up ft. Esotera & Tyrel Curtis",
+      "type": "Featured",
+      "spotifyUrl": "https://open.spotify.com/artist/4jg6IGGUnrIEqL9PCXpwVq?si=qsPBVOs2Q06klVFgq3uj1A"
+    },
+    {
+      "id": "never-forget",
+      "title": "Never Forget",
+      "type": "Single",
+      "spotifyUrl": "https://open.spotify.com/artist/4jg6IGGUnrIEqL9PCXpwVq?si=qsPBVOs2Q06klVFgq3uj1A"
+    },
+    {
+      "id": "get-to-this-money",
+      "title": "GET TO THIS MONEY ft. LIL RUSSEL...",
+      "type": "Featured",
+      "spotifyUrl": "https://open.spotify.com/artist/4jg6IGGUnrIEqL9PCXpwVq?si=qsPBVOs2Q06klVFgq3uj1A"
+    },
+    {
+      "id": "channeling-frequencies",
+      "title": "Channeling Frequencies",
+      "type": "Single",
+      "spotifyUrl": "https://open.spotify.com/artist/4jg6IGGUnrIEqL9PCXpwVq?si=qsPBVOs2Q06klVFgq3uj1A"
+    },
+    {
+      "id": "fighting-demons",
+      "title": "Fighting Demons ft. Tray Good",
+      "type": "Featured",
+      "spotifyUrl": "https://open.spotify.com/artist/4jg6IGGUnrIEqL9PCXpwVq?si=qsPBVOs2Q06klVFgq3uj1A"
+    },
+    {
+      "id": "the-ones-cypher",
+      "title": "\"The One(s)\" Cypher ft. TrevMENT...",
+      "type": "Featured",
+      "spotifyUrl": "https://open.spotify.com/artist/4jg6IGGUnrIEqL9PCXpwVq?si=qsPBVOs2Q06klVFgq3uj1A"
+    },
+    {
+      "id": "pink-panther-ft-abushady",
+      "title": "Pink Panther (Ft. Abushady)",
+      "type": "Featured",
+      "spotifyUrl": "https://open.spotify.com/artist/4jg6IGGUnrIEqL9PCXpwVq?si=qsPBVOs2Q06klVFgq3uj1A"
+    }
+  ],
+  "stats": {
+    "monthlyListeners": "13.1K",
+    "nectarDropPlays": "268,103",
+    "disclaimer": "Stats as captured from platform screenshots; may change."
+  }
+}

@@ -1,0 +1,244 @@
+{
+  "impactStats": [
+    { "value": "10M+", "label": "Total Video Views" },
+    { "value": "3,000+", "label": "Reels Created with JEWSUS Music" },
+    { "value": "268K+", "label": "Spotify Plays — Nectar Drop" },
+    { "value": "20+", "label": "Live & Media Appearances" }
+  ],
+  "pastPerformances": [
+    {
+      "id": "maps-cypher",
+      "title": "MAPS Conference — Psychedelic Science Cypher",
+      "type": "Live Performance",
+      "description": "Performed an unrehearsed freestyle cypher in front of thousands at the MAPS Psychedelic Science Conference — one of the largest gatherings of researchers, clinicians, and advocates in the conscious health space.",
+      "context": "Performed in front of thousands of attendees",
+      "youtubeUrl": null,
+      "instagramUrl": "https://www.instagram.com/reel/DLkQLlwAgyu/?igsh=MW90eTF6cWxneW16Zw==",
+      "embedType": "instagram",
+      "featured": true
+    },
+    {
+      "id": "envision-festival",
+      "title": "Envision Festival — Never Back Down",
+      "type": "Live Performance",
+      "description": "Performed Never Back Down live at Envision Festival in Costa Rica — a world-renowned gathering of artists, healers, and conscious leaders.",
+      "context": "Envision Festival, Costa Rica",
+      "youtubeUrl": "https://youtu.be/anKNvQujJxY?si=SM67quf2XtW6ZjDL",
+      "instagramUrl": null,
+      "embedType": "youtube",
+      "youtubeId": "anKNvQujJxY",
+      "featured": true
+    },
+    {
+      "id": "cafe-paradiso",
+      "title": "1-Hour Live Set — Cafe Paradiso",
+      "type": "Live Set",
+      "description": "A full one-hour live performance showcasing the full range of the JEWSUS catalog — from high-energy hip-hop to conscious spoken word and freestyle.",
+      "context": "Cafe Paradiso",
+      "youtubeUrl": "https://youtu.be/9vghB3My3B4?si=OmZMmuAUkw48DYxc",
+      "instagramUrl": null,
+      "embedType": "youtube",
+      "youtubeId": "9vghB3My3B4",
+      "featured": false
+    },
+    {
+      "id": "harry-mack",
+      "title": "Freestyle with Harry Mack",
+      "type": "Freestyle / Collaboration",
+      "description": "A viral freestyle collaboration with Harry Mack — one of the most acclaimed freestyle rappers in the world. The exchange was raw, unrehearsed, and demonstrated elite improvisational ability.",
+      "context": "Viral collaboration",
+      "youtubeUrl": null,
+      "instagramUrl": "https://www.instagram.com/reel/DTRjgh_kfod/?igsh=MWJoMG4zdHNuNGp3ZA==",
+      "embedType": "instagram",
+      "featured": true
+    },
+    {
+      "id": "age-12-freestyle",
+      "title": "First Freestyle — Age 12",
+      "type": "Archival",
+      "description": "The earliest recorded freestyle by David Townshend at age 12. Included here as a testament to the origin story — a gift recognized early and refined over decades.",
+      "context": "Archival footage",
+      "youtubeUrl": "https://youtu.be/1Db7cn5xAcg?si=f0TlMYPOKE86c_C7",
+      "instagramUrl": null,
+      "embedType": "youtube",
+      "youtubeId": "1Db7cn5xAcg",
+      "featured": false
+    }
+  ],
+  "mediaAppearances": [
+    {
+      "id": "lj-fino-interview",
+      "title": "Interview with LJ FINO",
+      "type": "Media Interview",
+      "description": "A featured interview with LJ FINO exploring the intersection of conscious music, community building, and the JEWSUS project.",
+      "instagramUrl": "https://www.instagram.com/reel/DR41Nf5COJf/?igsh=emdpNDE4bXNjZTNy",
+      "embedType": "instagram"
+    },
+    {
+      "id": "maejor-interview",
+      "title": "Interview with MAEJOR",
+      "type": "Media Interview",
+      "description": "A deep-dive conversation with Grammy-winning producer and artist MAEJOR — covering music, purpose, and the creative process.",
+      "instagramUrl": "https://www.instagram.com/reel/DLc9KYaAxyj/?igsh=MWVzMWp1dnN6c203Ng==",
+      "embedType": "instagram"
+    },
+    {
+      "id": "nectar-drop-1m",
+      "title": "Nectar Drop — 1,000,000 Views",
+      "type": "Milestone",
+      "description": "Nectar Drop crossed 1,000,000 views — a milestone moment that validated the reach and resonance of conscious hip-hop reaching mainstream audiences.",
+      "instagramUrl": "https://www.instagram.com/reel/C4Dx8StuQKK/?igsh=ZzFyZmJsdGZxNTM0",
+      "embedType": "instagram"
+    }
+  ],
+  "musicVideos": [
+    {
+      "id": "nectar-drop-mv",
+      "title": "Nectar Drop",
+      "youtubeId": "qwB7yBkvXiM",
+      "youtubeUrl": "https://youtu.be/qwB7yBkvXiM?si=OuNmyHLNhRP-WCA9",
+      "stats": "268,103+ Spotify plays | 1M+ total views"
+    },
+    {
+      "id": "lavender-dream-mv",
+      "title": "Lavender Dream",
+      "youtubeId": "WgZKOtfLYrM",
+      "youtubeUrl": "https://youtu.be/WgZKOtfLYrM?si=t2YE2q_IgJ2_yWQQ",
+      "stats": null
+    },
+    {
+      "id": "ones-waiting-mv",
+      "title": "Ones We've Been Waiting For",
+      "youtubeId": "VFiD6eoUZx0",
+      "youtubeUrl": "https://youtu.be/VFiD6eoUZx0?si=2AWnPePomgKgQRv7",
+      "stats": null
+    },
+    {
+      "id": "who-we-are-mv",
+      "title": "Who We Are",
+      "youtubeId": "GVW7b2HkDpA",
+      "youtubeUrl": "https://youtu.be/GVW7b2HkDpA?si=qxVFNEAlbAEJgjV9",
+      "stats": null
+    },
+    {
+      "id": "soul-food-mv",
+      "title": "Soul Food",
+      "youtubeId": "i9oM8G-EDcw",
+      "youtubeUrl": "https://youtu.be/i9oM8G-EDcw?si=Jo-DaTqGU5prGiau",
+      "stats": null
+    },
+    {
+      "id": "god-consciousness-mv",
+      "title": "God Consciousness",
+      "youtubeId": "n1wPXRtSr28",
+      "youtubeUrl": "https://youtu.be/n1wPXRtSr28?si=6eeJMjWBpTLGsVSF",
+      "stats": null
+    }
+  ],
+  "attendedEvents": [
+    {
+      "id": "maps-conference",
+      "name": "MAPS Psychedelic Science Conference",
+      "role": "Performer & Attendee",
+      "description": "One of the world's largest gatherings of psychedelic researchers, clinicians, advocates, and cultural leaders.",
+      "category": "Health & Consciousness"
+    },
+    {
+      "id": "envision-festival-att",
+      "name": "Envision Festival",
+      "role": "Performer",
+      "location": "Costa Rica",
+      "description": "World-renowned festival at the intersection of music, art, movement, and conscious living.",
+      "category": "Culture & Arts"
+    },
+    {
+      "id": "art-basel",
+      "name": "Art Basel",
+      "role": "Featured",
+      "location": "Miami, FL",
+      "description": "The world's leading modern and contemporary art fair, held annually in Miami — a convergence point for culture, capital, and creativity.",
+      "category": "Arts & Culture"
+    },
+    {
+      "id": "biohack-summit",
+      "name": "Biohack Yourself Summit",
+      "role": "Strategic Partner & Media",
+      "description": "Annual summit at the intersection of performance science, entrepreneurship, and conscious leadership — David serves as Journalist & Strategic Partner.",
+      "category": "Health & Performance"
+    },
+    {
+      "id": "diwali-festival",
+      "name": "Diwali Festival",
+      "role": "Performer",
+      "description": "Cultural celebration of light and community — performed to a diverse audience as part of the festival's musical program.",
+      "category": "Culture & Community"
+    }
+  ],
+  "featuredEvents": [
+    {
+      "id": "fe1",
+      "name": "Spider Network Founder Mastermind",
+      "category": "Business",
+      "city": "Miami, FL",
+      "frequency": "Monthly",
+      "description": "An intimate gathering of founders, operators, and investors sharing intelligence, holding each other accountable, and building strategic alliances. Invitation required.",
+      "status": "Recurring"
+    },
+    {
+      "id": "fe2",
+      "name": "Biohack Yourself Summit",
+      "category": "Health & Performance",
+      "city": "Miami, FL",
+      "frequency": "Annual",
+      "description": "A premier gathering at the intersection of performance science, entrepreneurship, and conscious leadership. David Townshend serves as a Strategic Partner and media collaborator.",
+      "status": "Annual Event"
+    },
+    {
+      "id": "fe3",
+      "name": "Private Investor Dinner",
+      "category": "Investment",
+      "city": "Miami, FL",
+      "frequency": "Quarterly",
+      "description": "A curated dinner connecting capital allocators, family office representatives, and investment operators. Off-record, relationship-first environment.",
+      "status": "Recurring"
+    }
+  ],
+  "networkDirectory": [
+    {
+      "id": "nd1",
+      "name": "Founder Masterminds Miami",
+      "category": "Business",
+      "city": "Miami, FL",
+      "frequency": "Monthly",
+      "description": "High-caliber founder roundtables focused on operational challenges, growth strategy, and accountability.",
+      "note": "Example — Editable"
+    },
+    {
+      "id": "nd2",
+      "name": "Investor Dinners",
+      "category": "Investment",
+      "city": "Miami, FL",
+      "frequency": "Quarterly",
+      "description": "Private dinners connecting capital allocators, fund managers, and deal originators.",
+      "note": "Example — Editable"
+    },
+    {
+      "id": "nd3",
+      "name": "Biohacking & Wellness Meetups",
+      "category": "Health & Performance",
+      "city": "Miami, FL",
+      "frequency": "Monthly",
+      "description": "Community gatherings at the frontier of performance optimization, longevity, and conscious health.",
+      "note": "Example — Editable"
+    },
+    {
+      "id": "nd4",
+      "name": "Media & Creator Salons",
+      "category": "Media",
+      "city": "Miami, FL",
+      "frequency": "Monthly",
+      "description": "Intimate salon-style evenings for journalists, content creators, media executives, and brand strategists.",
+      "note": "Example — Editable"
+    }
+  ]
+}
